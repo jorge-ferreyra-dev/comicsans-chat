@@ -1,0 +1,28 @@
+{
+  "name": "comicsans-chat",
+  "version": "1.0.0",
+  "description": "SPA de conversación con personajes ficticios mediante inteligencia artificial.",
+  "main": "src/app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jorge-ferreyra-dev/comicsans-chat.git"
+  },
+  "keywords": [
+    "spa",
+    "javascript",
+    "chatbot",
+    "gemini"
+  ],
+  "author": "Jorge Ferreyra",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/jorge-ferreyra-dev/comicsans-chat/issues"
+  },
+  "homepage": "https://github.com/jorge-ferreyra-dev/comicsans-chat#readme"
+}

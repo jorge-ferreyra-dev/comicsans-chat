@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | ComicSans Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header >
+        <div class="marca">
+            <img src="/src/assets/images/logo.svg" alt="" class="marca-logo">
+            <span class="marca-nombre">ComicSans Chat</span>
+        </div>
+
+        <button type="button" class="btn-hamburguesa" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+        </button>
+
+        <nav class="nav" id="nav-principal">
+            <ul class="nav-lista">
+                <li class="nav-item"><a href="/home" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="/chat" class="nav-link">Chat</a></li>
+                <li class="nav-item"><a href="/about" class="nav-link">Sobre nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app">
+        <section class="hero">
+            <h1>La ficción está a un mensaje de distancia.</h1>
+            <p>Conversá con tus personajes favoritos y descubrí una nueva forma de interactuar con sus universos.</p>
+        </section>
+
+        <article class="card-personaje">
+            <div class="contenedor-imagen">
+                <img src="/src/assets/images/tony-stark.jpeg" alt="Tony Stark" class="img-personaje">
+            </div>
+
+            <div class="info-personaje">
+                <p class="franquicia-personaje">Marvel · Iron Man</p>
+                <h2>Tony Stark</h2>
+                <p class="descripcion-personaje">Genio, inventor y superhéroe. Conversá con una de las mentes más brillantes del universo Marvel, con su característico ingenio y sarcasmo.</p>
+        
+                <a href="/chat" class="btn-chat">Empezar a chatear</a>
+            </div>
+        </article>
+
+        <p class="aviso-ia">Conversaciones simuladas mediante IA.</p>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-marca">
+            <p class="footer-nombre">ComicSans Chat</p>
+            <p class="footer-credito">Desarrollado para ComicSansCon.</p>
+        </div>
+
+        <p class="footer-aviso">Proyecto educativo no oficial.</p>
+    </footer>
+    
+</body>
+</html>

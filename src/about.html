@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre nosotros | ComicSans Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header >
+        <div class="marca">
+            <img src="/src/assets/images/logo.svg" alt="" class="marca-logo">
+            <span class="marca-nombre">ComicSans Chat</span>
+        </div>
+
+        <button type="button" class="btn-hamburguesa" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+        </button>
+
+        <nav class="nav">
+            <ul class="nav-lista">
+                <li class="nav-item"><a href="/home" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="/chat" class="nav-link">Chat</a></li>
+                <li class="nav-item"><a href="/about" class="nav-link">Sobre nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app">
+        <section class="about-intro">
+            <h1>Sobre nosotros</h1>
+            <p>Conocé el proyecto que acerca tus personajes favoritos al mundo real.</p>
+        </section>
+
+        <div class="about-contenido">
+            <article class="about-card">
+                <h2>El proyecto</h2>
+                <p>ComicSans Chat es una aplicación web que permite conversar con personajes ficticios mediante inteligencia artificial. Un proyecto educativo desarrollado para ComicSansCon.</p>
+            </article>
+
+            <article class="about-card">
+                <h2>¿Cómo funciona?</h2>
+                <p>Iniciá una conversación, escribí tu mensaje y recibí respuestas generadas por inteligencia artificial que simulan la personalidad del personaje.</p>
+            </article>
+
+            <article class="about-card">
+                <div class="about-personaje">
+                    <img src="/src/assets/images/tony-stark.jpeg" alt="" class="about-avatar" >
+                    <div class="about-personaje-info">
+                        <h2>Tony Stark</h2>
+                        <p class="franquicia-personaje">Marvel · Iron Man</p>
+                    </div>
+                </div>
+                <p>Genio, inventor y superhéroe. Su inteligencia, creatividad y sarcasmo inspiran la personalidad de nuestro primer personaje.</p>
+            </article>
+
+            <article class="about-card">
+                <h2>Tecnologías utilizadas</h2>
+
+                
+                <ul class="about-tecnologias">
+                    <li class="tecnologia-item">HTML5</li>
+                    <li class="tecnologia-item">CSS3</li>
+                    <li class="tecnologia-item">JavaScript</li>
+                    <li class="tecnologia-item">Gemini</li>
+                    <li class="tecnologia-item">Vercel</li>
+                    <li class="tecnologia-item">Vitest</li>
+                </ul>
+            </article>
+
+        </div>
+
+        <div class="about-cierre">
+            <p class="about-aviso">Proyecto educativo no oficial. Las conversaciones son simuladas mediante inteligencia artificial.</p>
+            <a class="btn-chat" href="/chat">Empezar a chatear</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-marca">
+            <p class="footer-nombre">ComicSans Chat</p>
+            <p class="footer-credito">Desarrollado para ComicSansCon.</p>
+        </div>
+
+        <p class="footer-aviso">Proyecto educativo no oficial.</p>
+    </footer>
+    
+</body>
+</html>

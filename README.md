@@ -115,8 +115,8 @@ Se incorporarán durante el desarrollo de la interfaz.
 
 - [x] Análisis de requisitos.
 - [x] Planificación y diseño.
-- [ ] Inicialización y configuración del proyecto.
-- [ ] Desarrollo de la interfaz responsive.
+- [x] Inicialización y configuración del proyecto.
+- [x] Desarrollo de la interfaz responsive.
 - [ ] Implementación de la navegación SPA.
 - [ ] Implementación del chat.
 - [ ] Integración con Gemini.
@@ -142,6 +142,12 @@ Durante el desarrollo del proyecto se utiliza ChatGPT como herramienta de asiste
 | Documentación | Generación de la primera versión del README.md. |
 
 La metodología prioriza la comprensión de los conceptos y la implementación autónoma del código por parte del estudiante. La inteligencia artificial cumple principalmente el rol de tutor, asesor de diseño y revisor.
+
+### Documentación del uso de inteligencia artificial
+
+El registro detallado de las intervenciones de IA, los prompts utilizados, las respuestas obtenidas, las decisiones técnicas y las evidencias del proceso de aprendizaje se encuentra disponible en:
+
+[Registro del uso de inteligencia artificial](./docs/uso-ia.md)
 
 Este registro se actualizará a medida que avance el proyecto.
 

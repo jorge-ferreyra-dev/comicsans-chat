@@ -26,14 +26,25 @@ Su personalidad se caracteriza por:
 
 La elección de este personaje se debe al interés por la ciencia y la tecnología, así como a su personalidad distintiva, que permite generar conversaciones entretenidas e interesantes.
 
-## Funcionalidades previstas
+## Funcionalidades
 
-- Navegación entre vistas mediante History API.
+### Funcionalidades implementadas
+
+- Navegación entre vistas mediante History API sin recargar la página.
+- Renderizado dinámico de las vistas mediante JavaScript.
+- Navegación mediante los botones Atrás y Adelante del navegador.
+- Acceso directo y recarga de las rutas de la SPA en el entorno de desarrollo.
+- Diseño responsive mediante una estrategia Mobile-First.
+- Menú hamburguesa funcional en dispositivos móviles.
+- Gestión dinámica de los atributos de accesibilidad del menú.
+- Diferenciación visual entre los mensajes del usuario y del personaje.
+- Interfaz visual del indicador de generación de respuestas y de los mensajes de error.
+
+### Funcionalidades pendientes
+
 - Conversaciones con un personaje ficticio mediante inteligencia artificial.
 - Integración con la API de Gemini.
-- Diseño responsive mediante una estrategia Mobile-First.
-- Diferenciación visual entre los mensajes del usuario y del personaje.
-- Indicador de generación de respuestas.
+- Gestión dinámica del indicador de generación de respuestas.
 - Gestión de errores.
 - Historial de conversación durante la sesión, hasta recargar la página.
 - Desplazamiento automático de la conversación.
@@ -48,22 +59,32 @@ La elección de este personaje se debe al interés por la ciencia y la tecnolog�
 | Chat | `/chat` | Interfaz de conversación con el personaje. |
 | About | `/about` | Información sobre el proyecto y el personaje seleccionado. |
 
-## Tecnologías previstas
+La ruta inicial `/` también muestra la vista Home.
+
+Las tres vistas se renderizan dinámicamente a partir de un único documento HTML mediante un router desarrollado en JavaScript.
+
+## Tecnologías
+
+### Tecnologías utilizadas
 
 - **HTML5:** estructura semántica de la aplicación.
 - **CSS3:** estilos y diseño responsive.
 - **Flexbox y CSS Grid:** distribución de los elementos.
 - **JavaScript:** lógica, interactividad y manipulación del DOM.
 - **History API:** navegación entre vistas sin recargar la página.
-- **Gemini API:** generación de respuestas mediante inteligencia artificial.
 - **Node.js y npm:** entorno de desarrollo y gestión de dependencias.
+- **Vite:** servidor de desarrollo y soporte para el desarrollo de la SPA.
+- **Git y GitHub:** control de versiones.
+
+### Tecnologías pendientes de integración
+
+- **Gemini API:** generación de respuestas mediante inteligencia artificial.
 - **Vitest:** pruebas automatizadas.
 - **Vercel:** funciones serverless y despliegue.
-- **Git y GitHub:** control de versiones.
 
 ## Identidad visual
 
-La aplicación tendrá un diseño minimalista y moderno, priorizando la facilidad de uso, la legibilidad y la consistencia visual.
+La aplicación presenta un diseño minimalista y moderno, priorizando la facilidad de uso, la legibilidad y la consistencia visual.
 
 ### Paleta de colores
 
@@ -81,7 +102,7 @@ Inter.
 
 ### Diseño responsive
 
-Se utilizará una estrategia Mobile-First con los siguientes rangos:
+Se utiliza una estrategia Mobile-First con los siguientes rangos:
 
 - **Mobile:** ancho inferior a 768 px.
 - **Tablet:** desde 768 px hasta menos de 1024 px.
@@ -91,15 +112,87 @@ Se utilizará una estrategia Mobile-First con los siguientes rangos:
 
 Las credenciales necesarias para acceder a la API de Gemini serán gestionadas mediante variables de entorno y utilizadas exclusivamente desde el backend.
 
-El archivo `.env.example` documentará las variables necesarias sin incluir credenciales reales.
+El archivo `.env.example` documenta las variables necesarias sin incluir credenciales reales.
+
+La integración del backend y la gestión efectiva de las credenciales se realizarán en etapas posteriores.
 
 ## Instalación y configuración
 
-Pendiente de documentación.
+### Requisitos previos
+
+- Node.js.
+- npm.
+- Git.
+
+El entorno de desarrollo actual utiliza Node.js v22.18.0 y Vite v8.4.4.
+
+### Instalación local
+
+1. Clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/jorge-ferreyra-dev/comicsans-chat.git
+   ```
+
+2. Ingresar a la carpeta del proyecto:
+
+   ```bash
+   cd comicsans-chat
+   ```
+
+3. Instalar las dependencias:
+
+   ```bash
+   npm install
+   ```
+
+4. Iniciar el servidor de desarrollo:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Abrir en el navegador la dirección indicada por Vite, normalmente:
+
+   http://localhost:5173/
+
+Para detener el servidor de desarrollo, utilizar `Ctrl + C` en la terminal.
+
+### Configuración del servidor de desarrollo
+
+Vite utiliza la carpeta `src/` como raíz de la aplicación mediante el comando `vite src`, definido en los scripts de `package.json`.
+
+Esta configuración permite trabajar con las rutas virtuales de la SPA y acceder directamente a las vistas sin depender de documentos HTML independientes.
+
+Actualmente no es necesario configurar credenciales de Gemini para ejecutar la aplicación, debido a que la integración con inteligencia artificial todavía no se encuentra implementada.
+
+## Verificación funcional
+
+Durante el desarrollo se realizaron pruebas manuales para comprobar el funcionamiento de la interfaz responsive y de la navegación SPA.
+
+### Resultados de la verificación de la SPA
+
+| Comprobación | Resultado |
+|---|---|
+| Renderizado de Home, Chat y About | Correcto |
+| Botones de acceso al chat | Correcto |
+| Navegación sin recargar la página | Correcto |
+| Navegación hacia atrás y adelante | Correcto |
+| Acceso directo y recarga de las rutas | Correcto |
+| Visualización del logo y las imágenes | Correcto |
+| Visibilidad del footer según la vista | Correcto |
+| Apertura y cierre del menú hamburguesa | Correcto |
+| Navegación horizontal en escritorio | Correcto |
+| Actualización de los atributos de accesibilidad | Correcto |
+| Ausencia de errores de JavaScript en consola durante las pruebas | Correcto |
+
+**Resultado: 11 de 11 comprobaciones manuales superadas.**
+
+Estas verificaciones corresponden al entorno de desarrollo local y no sustituyen las pruebas automatizadas.
 
 ## Pruebas automatizadas
 
-Pendiente de implementación.
+Pendiente de implementación mediante Vitest.
 
 ## Despliegue
 
@@ -107,7 +200,7 @@ Pendiente de implementación en Vercel.
 
 ## Capturas de pantalla
 
-Se incorporarán durante el desarrollo de la interfaz.
+Se incorporarán durante el desarrollo del proyecto.
 
 ## Estado del proyecto
 
@@ -117,7 +210,8 @@ Se incorporarán durante el desarrollo de la interfaz.
 - [x] Planificación y diseño.
 - [x] Inicialización y configuración del proyecto.
 - [x] Desarrollo de la interfaz responsive.
-- [ ] Implementación de la navegación SPA.
+- [x] Implementación de la navegación SPA.
+- [ ] Modularización de JavaScript.
 - [ ] Implementación del chat.
 - [ ] Integración con Gemini.
 - [ ] Pruebas automatizadas.
@@ -139,7 +233,13 @@ Durante el desarrollo del proyecto se utiliza ChatGPT como herramienta de asiste
 | Arquitectura | Orientación sobre la organización de archivos y separación de responsabilidades. |
 | Aprendizaje | Explicaciones técnicas y actividades de comprensión. |
 | Configuración | Orientación y revisión de los archivos iniciales. |
-| Documentación | Generación de la primera versión del README.md. |
+| Revisión de HTML y CSS | Identificación de errores y oportunidades de mejora en la estructura, accesibilidad y estilos. |
+| Navegación SPA | Explicación de History API, renderizado dinámico, eventos del DOM y gestión de rutas. |
+| Accesibilidad | Orientación sobre la implementación del menú hamburguesa y la actualización de atributos ARIA. |
+| Entorno de desarrollo | Orientación para la instalación y configuración de Vite. |
+| Depuración | Identificación de problemas relacionados con selectores CSS, métodos de JavaScript, rutas de recursos y recarga de vistas. |
+| Verificación | Organización de comprobaciones funcionales manuales. |
+| Documentación | Generación y actualización del README.md con asistencia de IA. |
 
 La metodología prioriza la comprensión de los conceptos y la implementación autónoma del código por parte del estudiante. La inteligencia artificial cumple principalmente el rol de tutor, asesor de diseño y revisor.
 

@@ -64,6 +64,7 @@ header {
     background-color: var(--color-surface);
     padding: 1rem;
     border-bottom: 1px solid var(--color-border);
+    position: relative;
 }
 
 /* Logo y nombre de empresa */
@@ -110,6 +111,9 @@ header {
 /* Estilos generales de navegación */
 .nav-lista {
     list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .nav-link {
@@ -581,5 +585,20 @@ input:focus-visible {
     /* Vista about */
     .about-contenido, .about-cierre {
         max-width: 1000px;
+    }
+}
+
+/* Limitar los estilos del menú abierto a móviles */
+@media(max-width: 767px){
+    .nav.nav-abierta {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-surface);
+    padding: 1rem;
+    border-bottom: 1px solid var(--color-border);
+    z-index: 10;
     }
 }
